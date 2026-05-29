@@ -1,0 +1,90 @@
+[
+  {
+    "customer_id": "cust_001",
+    "name": "星河制造",
+    "industry": "智能制造",
+    "region": "华东",
+    "size": "约800人",
+    "sales_team_size": 45,
+    "current_system": "传统CRM + Excel日报",
+    "business_goal": "缩短新销售培养周期，提升重点商机推进透明度",
+    "pain_points": [
+      "新销售入职前三个月客户回复质量不稳定",
+      "销售跟进记录格式不统一，主管难以判断真实进展",
+      "客户经常询问交付周期和定制化能力，销售容易过度承诺"
+    ],
+    "contacts": [
+      {
+        "name": "王总",
+        "role": "销售负责人",
+        "influence": "决策人",
+        "concerns": ["成单率", "销售过程管理", "新人培养"]
+      },
+      {
+        "name": "赵经理",
+        "role": "销售运营经理",
+        "influence": "关键影响人",
+        "concerns": ["日报质量", "CRM数据完整度", "流程落地"]
+      }
+    ]
+  },
+  {
+    "customer_id": "cust_002",
+    "name": "北辰软件",
+    "industry": "企业软件",
+    "region": "华北",
+    "size": "约300人",
+    "sales_team_size": 28,
+    "current_system": "轻量CRM + 企业微信沟通",
+    "business_goal": "提高线索转化率，统一客户回复口径",
+    "pain_points": [
+      "客户经常拿传统CRM和通用AI工具做比较",
+      "销售对产品差异化价值表达不稳定",
+      "报价沟通周期长，折扣口径不统一"
+    ],
+    "contacts": [
+      {
+        "name": "刘经理",
+        "role": "销售运营负责人",
+        "influence": "关键影响人",
+        "concerns": ["销售效率", "客户回复质量", "竞品对比"]
+      },
+      {
+        "name": "周总",
+        "role": "总经理",
+        "influence": "最终决策人",
+        "concerns": ["投入产出比", "实施成本", "团队采用率"]
+      }
+    ]
+  },
+  {
+    "customer_id": "cust_003",
+    "name": "华东零售集团",
+    "industry": "连锁零售",
+    "region": "华东",
+    "size": "约1500人",
+    "sales_team_size": 62,
+    "current_system": "钉钉日报 + 自建客户台账",
+    "business_goal": "先做区域试点，再推广到全国销售团队",
+    "pain_points": [
+      "多区域销售流程不统一",
+      "主管每天看大量日报但无法识别高风险商机",
+      "客户希望快速试点，对上线周期较敏感"
+    ],
+    "contacts": [
+      {
+        "name": "陈总",
+        "role": "业务副总",
+        "influence": "决策人",
+        "concerns": ["试点速度", "标准化复制", "管理看板"]
+      },
+      {
+        "name": "孙主管",
+        "role": "区域销售主管",
+        "influence": "使用方代表",
+        "concerns": ["操作负担", "日报自动化", "一线销售接受度"]
+      }
+    ]
+  }
+]
+

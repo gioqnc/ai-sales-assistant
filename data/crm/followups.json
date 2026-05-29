@@ -1,0 +1,42 @@
+[
+  {
+    "followup_id": "fu_001",
+    "customer_id": "cust_001",
+    "opportunity_id": "opp_001",
+    "date": "2026-05-20",
+    "channel": "视频会议",
+    "owner": "邓欣博",
+    "summary": "王总反馈新销售前三个月客户回复不稳定，尤其在价格、交付和定制化问题上容易答偏。赵经理表示当前日报字段不统一，主管无法快速判断商机风险。",
+    "customer_need": "希望建立销售知识库，让新人快速获得标准回复和下一步建议。",
+    "customer_objection": "担心AI回复不准确，产生错误承诺。",
+    "next_step": "提供包含引用来源和人工确认机制的试点方案。",
+    "risk_level": "medium"
+  },
+  {
+    "followup_id": "fu_002",
+    "customer_id": "cust_002",
+    "opportunity_id": "opp_002",
+    "date": "2026-05-21",
+    "channel": "电话沟通",
+    "owner": "邓欣博",
+    "summary": "刘经理询问与传统CRM和通用AI助手的差异，重点关注是否能统一产品口径、支持销售异议处理，以及是否能量化节省日报时间。",
+    "customer_need": "需要一个轻量工具先解决客户回复和跟进记录问题。",
+    "customer_objection": "担心系统只是套壳聊天机器人，无法结合业务上下文。",
+    "next_step": "准备竞品对比材料和演示用例。",
+    "risk_level": "medium"
+  },
+  {
+    "followup_id": "fu_003",
+    "customer_id": "cust_003",
+    "opportunity_id": "opp_003",
+    "date": "2026-05-22",
+    "channel": "线下拜访",
+    "owner": "邓欣博",
+    "summary": "陈总希望两周内看到区域试点效果，孙主管强调一线销售不愿意多填系统，最好能根据沟通内容自动生成日报和高风险提醒。",
+    "customer_need": "销售日报自动化和高风险商机识别。",
+    "customer_objection": "担心试点上线周期过长，影响业务节奏。",
+    "next_step": "确认试点范围，避免承诺完整定制上线。",
+    "risk_level": "high"
+  }
+]
+

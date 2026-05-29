@@ -1,0 +1,42 @@
+[
+  {
+    "opportunity_id": "opp_001",
+    "customer_id": "cust_001",
+    "title": "星河制造销售赋能试点",
+    "stage": "方案评估",
+    "amount": "20万-30万",
+    "expected_close_date": "2026-06-30",
+    "owner": "邓欣博",
+    "competitor": "传统CRM厂商A",
+    "decision_process": "销售负责人评估后提交总经理办公会",
+    "risk_tags": ["预算未最终确认", "客户关注价格", "存在定制化诉求"],
+    "next_step": "发送试点方案，确认试点范围和成功指标"
+  },
+  {
+    "opportunity_id": "opp_002",
+    "customer_id": "cust_002",
+    "title": "北辰软件AI销售回复助手",
+    "stage": "需求确认",
+    "amount": "10万-20万",
+    "expected_close_date": "2026-07-15",
+    "owner": "邓欣博",
+    "competitor": "内部自研方案",
+    "decision_process": "销售运营负责人初筛，总经理确认预算",
+    "risk_tags": ["决策链不清晰", "竞品比较频繁", "ROI需要量化"],
+    "next_step": "补充与通用AI助手、传统CRM的差异化说明"
+  },
+  {
+    "opportunity_id": "opp_003",
+    "customer_id": "cust_003",
+    "title": "华东零售区域销售日报自动化",
+    "stage": "试点沟通",
+    "amount": "30万-50万",
+    "expected_close_date": "2026-06-20",
+    "owner": "邓欣博",
+    "competitor": "暂无明确竞品",
+    "decision_process": "业务副总拍板，区域主管参与试点验收",
+    "risk_tags": ["交付周期敏感", "多区域流程差异大"],
+    "next_step": "约区域主管梳理日报模板和高风险商机判断标准"
+  }
+]
+
